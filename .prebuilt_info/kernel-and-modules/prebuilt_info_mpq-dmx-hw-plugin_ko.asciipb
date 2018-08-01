@@ -1,11 +1,11 @@
 drops {
   android_build_drop {
-    build_id: "4909210"
+    build_id: "4925034"
     target: "kernel"
     source_file: "mpq-dmx-hw-plugin.ko"
   }
   dest_file: "mpq-dmx-hw-plugin.ko"
-  version: "Linux version 4.9.96-g3d8dfe403ac5-ab4909210 (android-build@wphr2.hot.corp.google.com) (gcc version 4.9.x 20150123 (prerelease) (GCC) ) #1 SMP PREEMPT Tue Jul 24 09:01:52 UTC 2018"
+  version: "Linux version 4.9.96-g53d6e38ca22f-ab4925034 (android-build@vpef5.mtv.corp.google.com) (gcc version 4.9.x 20150123 (prerelease) (GCC) ) #1 SMP PREEMPT Wed Aug 1 09:01:05 UTC 2018"
   version_group: "kernel-and-modules"
   git_project: "device/google/bonito-kernel"
 }
